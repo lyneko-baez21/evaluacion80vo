@@ -1,4 +1,4 @@
-# Proyecto Final React (Desarrollo de Aplicaciones)
+# Proyecto Final eMILY KARYN BAEZ CRUZ (Desarrollo de Aplicaciones)
 
 Se construira un proyecto en ReactJS esta guia nos lleva paso a paso en como realizar la instalacion de los archivos de forma local en nuestros equipos.
 
